@@ -9,15 +9,15 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 10px;
-    background-color: transparent; /* ให้พื้นหลังโปร่งใส กลืนไปกับเว็บ SharePoint */
+    background-color: transparent;
   }
   .grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr; /* แบ่งเป็น 2 คอลัมน์ */
-    gap: 20px; /* ระยะห่างระหว่างปุ่ม */
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
   }
   .btn-custom {
-    background-color: #0b7a42; /* สีเขียวตามภาพต้นฉบับ */
+    background-color: #0b7a42;
     color: white;
     text-decoration: none;
     padding: 18px 20px;
@@ -28,8 +28,8 @@
     transition: transform 0.2s, background-color 0.2s;
   }
   .btn-custom:hover {
-    background-color: #085a31; /* สีเขียวเข้มขึ้นตอนเอาเมาส์ชี้ */
-    transform: translateY(-2px); /* ให้ปุ่มเด้งขึ้นนิดนึงเพิ่มมิติ */
+    background-color: #085a31;
+    transform: translateY(-2px);
   }
   .icon {
     margin-right: 18px;
@@ -51,7 +51,6 @@
     margin-top: 3px;
     font-weight: 500;
   }
-  /* ทำให้เป็น 1 คอลัมน์เวลาดูในหน้าจอมือถือ */
   @media (max-width: 600px) {
     .grid-container {
       grid-template-columns: 1fr;
@@ -79,4 +78,19 @@
 
     <a href="https://haadthipo365.sharepoint.com/:u:/s/RMCGConnect/IQAVGjXaAMELTb9uGqUvJ1mcAZ4QlYcsM30O9ZQuyVKZBhE?e=NdgAUF" target="_top" class="btn-custom">
       <div class="icon">
-         <svg xmlns="http://www.w3.
+         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="46" height="46">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+      </div>
+      <div class="text-container">
+        <span class="title-en">Risk Management</span>
+        <span class="title-th">บริหารความเสี่ยง</span>
+      </div>
+    </a>
+  </div>
+
+</body>
+</html>
